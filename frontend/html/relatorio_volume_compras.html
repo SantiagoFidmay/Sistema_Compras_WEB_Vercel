@@ -1,0 +1,61 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/style_cad.css">
+    <script src="../js/relatorio_volume_compras.js" defer></script>
+    <title>Tabela - Volume de Compras</title>
+</head>
+<body>
+    <nav>
+        <div class="nav_top">
+            <a href="../index.html" class="nav_logo">Sistema Compras</a>
+
+            <span class="titulo_menu">Usuários</span>
+            <a href="./usuario_cadastrar.html">Cadastrar</a>
+            <a href="./usuario_listar.html">Listar</a>
+            <a href="./usuario_consultar.html">Consultar</a>
+            <a href="./usuario_atualizar.html">Atualizar</a>
+            <a href="./usuario_apagar.html">Apagar</a>
+
+            <div class="nav_sep"></div>
+
+            <span class="titulo_menu">Produtos</span>
+            <a href="./produto_cadastrar.html">Cadastrar</a>
+            <a href="./produto_listar.html">Listar</a>
+            <a href="./produto_consultar.html">Consultar</a>
+            <a href="./produto_atualizar.html">Atualizar</a>
+            <a href="./produto_apagar.html">Apagar</a>
+
+            <div class="nav_sep"></div>
+
+            <span class="titulo_menu">Operações</span>
+            <a href="./movimento_cadastrar.html">Registrar Compra</a>
+            <a href="./movimento_listar.html">Histórico</a>
+
+            <div class="nav_sep"></div>
+
+            <span class="titulo_menu">Relatórios</span>
+            <a href="./relatorio_produtos_criticos.html">Produtos Críticos</a>
+            <a href="./relatorio_volume_compras.html">Volume de Compras</a>
+            <a href="./mov_historico_saida.html">Estoque Físico</a>
+            <a href="./mov_categoria_listar.html">Volume Financeiro</a>
+
+            <div class="nav_sep"></div>
+
+            <span class="titulo_menu">Dashboard</span>
+            <a href="./dashboard_produtos.html">Painel de Produtos</a>
+        </div>
+    </nav>
+    <main>
+        <h1>Relatório Analítico: Volume Comprado por Produto</h1>
+        <br>
+        <button id="btn_listar" class="btn_gerar">Carregar Tabela</button>
+        <br><br>
+        <div id="resposta" class="resposta"></div>
+        <div id="tabela_container"></div>
+    </main>
+</body>
+</html>

@@ -1,0 +1,1 @@
+const API_URL = 'https://sistemacompraswebrailway-production.up.railway.app';

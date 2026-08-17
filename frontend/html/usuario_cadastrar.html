@@ -1,0 +1,97 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/style_cad.css">
+    <script src="../js/usuario_cadastrar.js" defer></script>
+    <title>Cadastro do Usuário</title>
+</head>
+<body>
+    <nav>
+        <div class="nav_top">
+            <a href="../index.html" class="nav_logo">Sistema Compras</a>
+
+            <span class="titulo_menu">Usuários</span>
+            <a href="./usuario_cadastrar.html">Cadastrar</a>
+            <a href="./usuario_listar.html">Listar</a>
+            <a href="./usuario_consultar.html">Consultar</a>
+            <a href="./usuario_atualizar.html">Atualizar</a>
+            <a href="./usuario_apagar.html">Apagar</a>
+
+            <div class="nav_sep"></div>
+
+            <span class="titulo_menu">Produtos</span>
+            <a href="./produto_cadastrar.html">Cadastrar</a>
+            <a href="./produto_listar.html">Listar</a>
+            <a href="./produto_consultar.html">Consultar</a>
+            <a href="./produto_atualizar.html">Atualizar</a>
+            <a href="./produto_apagar.html">Apagar</a>
+
+            <div class="nav_sep"></div>
+
+            <span class="titulo_menu">Operações</span>
+            <a href="./movimento_cadastrar.html">Registrar Compra</a>
+            <a href="./movimento_listar.html">Histórico</a>
+
+            <div class="nav_sep"></div>
+
+            <span class="titulo_menu">Relatórios</span>
+            <a href="./relatorio_produtos_criticos.html">Produtos Críticos</a>
+            <a href="./relatorio_volume_compras.html">Volume de Compras</a>
+            <a href="./mov_historico_saida.html">Estoque Físico</a>
+            <a href="./mov_categoria_listar.html">Volume Financeiro</a>
+
+            <div class="nav_sep"></div>
+
+            <span class="titulo_menu">Dashboard</span>
+            <a href="./dashboard_produtos.html">Painel de Produtos</a>
+        </div>
+    </nav>
+    <main>
+        <h2>Formulário de Cadastro Manual</h2>
+        <br>
+        <form id="form_manual">
+            <label for="nome">Nome do Usuário</label><br>
+            <input type="text" id="nome" required><br><br>
+
+            <label for="sobrenome">Sobrenome</label><br>
+            <input type="text" id="sobrenome" required><br><br>
+
+            <label for="idade">Idade</label><br>
+            <input type="number" id="idade" required><br><br>
+
+            <label for="email">E-mail</label><br>
+            <input type="email" id="email" required><br><br>
+
+            <label for="telefone">Telefone</label><br>
+            <input type="text" id="telefone"><br><br>
+
+            <label for="endereco">Endereço</label><br>
+            <input type="text" id="endereco"><br><br>
+
+            <label for="cidade">Cidade</label><br>
+            <input type="text" id="cidade"><br><br>
+
+            <label for="estado">Estado</label><br>
+            <input type="text" id="estado"><br><br>
+
+            <button id="btn_cadastrar_manual">Cadastrar Usuário</button>
+        </form>
+        
+        <br><br><hr style="border: 1px dashed white; width: 60%; margin: 0 auto;"><br>
+
+        <h2>Cadastro Automatizado em Lote</h2>
+        <br>
+        <div id="container_lote">
+            <label>Realizar a carga inicial massiva importando dados estruturados diretamente da API externa DummyJSON:</label>
+            <br><br>
+            <button id="btn_carga_lote" style="background-color: #0284fd; width: 320px;">Executar Carga em Lote (BulkCreate)</button>
+        </div>
+
+        <br><br>
+        <div id="resposta" class="resposta"></div>
+    </main>
+</body>
+</html>

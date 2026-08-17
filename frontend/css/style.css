@@ -1,0 +1,131 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #1e293b;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* NAVBAR */
+nav {
+    background-color: #0f172a;
+    padding: 14px 32px;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+.nav_top {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    flex-wrap: wrap;
+}
+
+.nav_logo {
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: #f59e0b;
+    text-decoration: none;
+    white-space: nowrap;
+    margin-right: 20px;
+    letter-spacing: 0.5px;
+}
+
+.nav_sep {
+    width: 1px;
+    height: 18px;
+    background-color: rgba(255,255,255,0.1);
+    margin: 0 14px;
+}
+
+.titulo_menu {
+    font-size: 0.65rem;
+    font-weight: 700;
+    color: #475569;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-right: 6px;
+}
+
+nav a {
+    text-decoration: none;
+    font-size: 0.85rem;
+    color: #94a3b8;
+    padding: 5px 11px;
+    border-radius: 5px;
+    transition: background-color 0.15s, color 0.15s;
+    white-space: nowrap;
+}
+
+nav a:hover {
+    background-color: #1e293b;
+    color: #e2e8f0;
+}
+
+/* CONTEÚDO */
+main, footer {
+    text-align: center;
+    color: white;
+    padding: 60px 20px;
+}
+
+h1 {
+    font-size: 2.4rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: #f1f5f9;
+}
+
+h2 {
+    font-size: 1.1rem;
+    font-weight: 400;
+    color: #64748b;
+}
+
+hr {
+    border: 0;
+    height: 1px;
+    background-color: rgba(255, 255, 255, 0.08);
+    margin: 12px 0;
+}
+
+/* CONTAINER GERENCIAL DOS GRÁFICOS */
+.container_grafico {
+    width: 90%;
+    max-width: 1100px;
+    height: 600px;
+    margin: 30px auto;
+    background-color: rgba(0, 0, 0, 0.2);
+    padding: 25px;
+    border-radius: 16px;
+    border: 2px solid rgba(255, 255, 255, 0.1);
+}
+
+/* BOTÃO DE EMISSÃO DE RELATÓRIO PADRONIZADO */
+.btn_gerar {
+    background-color: black;
+    color: white;
+    font-size: 1.25rem;
+    font-weight: bold;
+    padding: 12px 24px;
+    border: 2px solid white;
+    border-radius: 16px;
+    cursor: pointer;
+    transition: transform 0.2s ease, background-color 0.2s;
+}
+
+.btn_gerar:hover {
+    background-color: #1e1e1e;
+    transform: scale(1.03);
+}
+
+/* TEXTO DE RETORNO DO FRONT-END */
+.resposta {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: white;
+    margin: 15px auto;
+}

@@ -1,0 +1,106 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="../js/dashboard_produtos.js" defer></script>
+    <title>Dashboard de Produtos</title>
+    <style>
+        .cards-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+            margin-top: 20px;
+        }
+        .card {
+            background-color: #0f4c81;
+            border: 2px solid white;
+            border-radius: 10px;
+            width: 250px;
+            padding: 15px;
+            text-align: center;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.5);
+            transition: transform 0.2s;
+        }
+        .card:hover {
+            transform: scale(1.05);
+        }
+        .card img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 5px;
+            margin-bottom: 10px;
+            background-color: white;
+        }
+        .card h3 {
+            font-size: 18px;
+            margin-bottom: 10px;
+        }
+        .card p {
+            margin: 5px 0;
+            font-size: 14px;
+        }
+        .price {
+            font-weight: bold;
+            color: lightgreen;
+            font-size: 16px;
+        }
+        .stock {
+            color: #ffaa00;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="nav_top">
+            <a href="../index.html" class="nav_logo">Sistema Compras</a>
+
+            <span class="titulo_menu">Usuários</span>
+            <a href="./usuario_cadastrar.html">Cadastrar</a>
+            <a href="./usuario_listar.html">Listar</a>
+            <a href="./usuario_consultar.html">Consultar</a>
+            <a href="./usuario_atualizar.html">Atualizar</a>
+            <a href="./usuario_apagar.html">Apagar</a>
+
+            <div class="nav_sep"></div>
+
+            <span class="titulo_menu">Produtos</span>
+            <a href="./produto_cadastrar.html">Cadastrar</a>
+            <a href="./produto_listar.html">Listar</a>
+            <a href="./produto_consultar.html">Consultar</a>
+            <a href="./produto_atualizar.html">Atualizar</a>
+            <a href="./produto_apagar.html">Apagar</a>
+
+            <div class="nav_sep"></div>
+
+            <span class="titulo_menu">Operações</span>
+            <a href="./movimento_cadastrar.html">Registrar Compra</a>
+            <a href="./movimento_listar.html">Histórico</a>
+
+            <div class="nav_sep"></div>
+
+            <span class="titulo_menu">Relatórios</span>
+            <a href="./relatorio_produtos_criticos.html">Produtos Críticos</a>
+            <a href="./relatorio_volume_compras.html">Volume de Compras</a>
+            <a href="./mov_historico_saida.html">Estoque Físico</a>
+            <a href="./mov_categoria_listar.html">Volume Financeiro</a>
+
+            <div class="nav_sep"></div>
+
+            <span class="titulo_menu">Dashboard</span>
+            <a href="./dashboard_produtos.html">Painel de Produtos</a>
+        </div>
+    </nav>
+    <main>
+        <h1>Dashboard - Catálogo de Produtos</h1>
+        <br>
+        <button id="btn_listar" class="btn_gerar">Carregar Dashboard</button>
+        <br><br>
+        <div id="resposta" class="resposta"></div>
+        <div class="cards-container" id="cards_container"></div>
+    </main>
+</body>
+</html>
