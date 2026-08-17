@@ -5,7 +5,7 @@ let tabela_container = document.getElementById('tabela_container')
 btn_listar.addEventListener('click', () => {
     resposta.innerHTML = '<p style="color: yellow;">Buscando relatório de volume de compras...</p>'
 
-    fetch('http://localhost:3000/relatorio/volume-compras')
+    fetch(`${API_URL}/relatorio/volume-compras`)
     .then(res => res.json())
     .then(dados => {
         if (dados.length === 0) {

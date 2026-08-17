@@ -27,7 +27,7 @@ btn_atualizar.addEventListener('click', (e) => {
 
     resposta.innerHTML = '<p style="color: yellow;">Atualizando o Usuário no banco de dados...</p>'
 
-    fetch(`http://localhost:3000/usuarios/${id}`, {
+    fetch(`${API_URL}/usuarios/${id}`, {
         method: 'PUT',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(dadosAtualizados)

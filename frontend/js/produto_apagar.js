@@ -14,7 +14,7 @@ btn_apagar.addEventListener('click', () => {
 
     resposta.innerHTML = '<p style="color: yellow;">Processando a exclusão do Produto...</p>'
 
-    fetch(`http://localhost:3000/produtos/${id}`, {
+    fetch(`${API_URL}/produtos/${id}`, {
         method: 'DELETE',
         headers: { 'Content-Type': 'application/json' }
     })

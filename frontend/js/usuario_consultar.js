@@ -14,7 +14,7 @@ btn_consultar.addEventListener('click', () => {
 
     resposta.innerHTML = '<p style="color: yellow;">Consultando o Usuário no banco de dados...</p>'
 
-    fetch(`http://localhost:3000/usuarios/${id}`)
+    fetch(`${API_URL}/usuarios/${id}`)
     .then(res => res.json())
     .then(dados => {
         if (dados.message) {

@@ -5,7 +5,7 @@ let cards_container = document.getElementById('cards_container')
 btn_listar.addEventListener('click', () => {
     resposta.innerHTML = '<p style="color: yellow;">Carregando painel de produtos...</p>'
 
-    fetch('http://localhost:3000/produtos')
+    fetch(`${API_URL}/produtos`)
     .then(res => res.json())
     .then(dados => {
         if (dados.length === 0) {

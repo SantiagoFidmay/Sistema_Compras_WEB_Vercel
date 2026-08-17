@@ -34,7 +34,7 @@ btn_registrar.addEventListener('click', (e) => {
 
     resposta.innerHTML = '<p style="color: yellow;">Processando a movimentação de estoque...</p>'
 
-    fetch('http://localhost:3000/compra', {
+    fetch(`${API_URL}/compra`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(dadosCompra)

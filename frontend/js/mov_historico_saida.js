@@ -3,7 +3,7 @@ let gerar_grafico = document.getElementById('gerar_grafico')
 let meuGrafico = null
 
 gerar_grafico.addEventListener('click', () => {
-    fetch('http://localhost:3000/relatorio/produtos-criticos')
+    fetch(`${API_URL}/relatorio/produtos-criticos`)
     .then(res => res.json())
     .then(dados => {
         console.log("=========================================")
