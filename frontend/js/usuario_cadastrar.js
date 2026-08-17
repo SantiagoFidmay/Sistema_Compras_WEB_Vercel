@@ -2,6 +2,8 @@ let resposta = document.getElementById('resposta')
 let btn_cadastrar_manual = document.getElementById('btn_cadastrar_manual')
 let btn_carga_lote = document.getElementById('btn_carga_lote')
 
+const API_URL = 'https://sistemacompraswebrailway-production.up.railway.app'
+
 // =========================================================================
 // COMPORTAMENTO 1: CADASTRO MANUAL DO USUÁRIO
 // =========================================================================
@@ -34,7 +36,7 @@ btn_cadastrar_manual.addEventListener('click', (e) => {
         estado: estado
     }]
 
-    fetch('http://localhost:3000/usuarios/carga-lote', {
+    fetch(`${API_URL}/usuarios/carga-lote`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(usuario)
@@ -64,7 +66,7 @@ btn_carga_lote.addEventListener('click', (e) => {
         resposta.innerHTML = '<p style="color: cyan;">Dados recebidos com sucesso! Transmitindo lote para o back-end...</p>'
         
         // 2. Repassa o array bruto (.users) diretamente ao endpoint de carga em lote
-        return fetch('http://localhost:3000/usuarios/carga-lote', {
+        return fetch(`${API_URL}/usuarios/carga-lote`, {
             method: 'POST',
             headers: { 
                 'Content-Type': 'application/json' 
@@ -78,6 +80,6 @@ btn_carga_lote.addEventListener('click', (e) => {
     })
     .catch(err => {
         console.error('Erro na carga em lote:', err)
-        resposta.innerHTML = '<p style="color: red;">Falha ao processar os dados da carga em lote no servidor local.</p>'
+        resposta.innerHTML = '<p style="color: red;">Falha ao processar os dados da carga em lote no servidor.</p>'
     })
 })
