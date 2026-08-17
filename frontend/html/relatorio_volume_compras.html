@@ -5,6 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="../css/style.css">
     <link rel="stylesheet" href="../css/style_cad.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@3.9.1/dist/chart.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels@2.2.0/dist/chartjs-plugin-datalabels.min.js" defer></script>
     <script src="../js/config.js" defer></script>
     <script src="../js/relatorio_volume_compras.js" defer></script>
     <title>Tabela - Volume de Compras</title>
@@ -53,10 +55,12 @@
     <main>
         <h1>Relatório Analítico: Volume Comprado por Produto</h1>
         <br>
-        <button id="btn_listar" class="btn_gerar">Carregar Tabela</button>
+        <button id="gerar_grafico" class="btn_gerar">Gerar Gráfico</button>
         <br><br>
-        <div id="resposta" class="resposta"></div>
-        <div id="tabela_container"></div>
+        <div id="resposta" class="resposta">Clique no botão para renderizar...</div>
+        <div class="container_grafico">
+            <canvas id="graf"></canvas>
+        </div>
     </main>
 </body>
 </html>
