@@ -34,12 +34,19 @@ btn_registrar.addEventListener('click', (e) => {
 
     resposta.innerHTML = '<p style="color: yellow;">Processando a movimentação de estoque...</p>'
 
-    fetch(`${API_URL}/compra`, {
+    // Rota exata do seu backend: /compra (no singular para o POST)
+    fetch('https://sistemacompraswebrailway-production.up.railway.app/compra', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(dadosCompra)
     })
-    .then(res => res.json())
+    .then(async res => {
+        const dados = await res.json()
+        if (!res.ok) {
+            throw new Error(dados.message || 'Erro ao processar a requisição no servidor')
+        }
+        return dados
+    })
     .then(dados => {
         if (dados.message && (dados.message.includes('não encontrado') || dados.message.includes('insuficiente') || dados.message.includes('Inválida') || dados.message.includes('obrigatórios'))) {
             resposta.innerHTML = `<p style="color: #ffaa00;">${dados.message}</p>`
@@ -59,6 +66,6 @@ btn_registrar.addEventListener('click', (e) => {
     })
     .catch(err => {
         console.error('Erro ao registrar a Compra:', err)
-        resposta.innerHTML = '<p style="color: red;">Erro ao registrar a Compra no servidor.</p>'
+        resposta.innerHTML = `<p style="color: red;">${err.message || 'Erro ao registrar a Compra no servidor.'}</p>`
     })
 })
