@@ -2,7 +2,8 @@ let resposta = document.getElementById('resposta')
 let btn_cadastrar_manual = document.getElementById('btn_cadastrar_manual')
 let btn_carga_lote = document.getElementById('btn_carga_lote')
 
-const API_URL = 'https://sistemacompraswebrailway-production.up.railway.app'
+// Garante que a URL seja usada sem causar erro de redeclaração no navegador
+var API_URL = window.API_URL || 'https://sistemacompraswebrailway-production.up.railway.app'
 
 // =========================================================================
 // COMPORTAMENTO 1: CADASTRO MANUAL DO USUÁRIO
