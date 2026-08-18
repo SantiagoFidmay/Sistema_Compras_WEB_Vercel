@@ -2,9 +2,6 @@ let resposta = document.getElementById('resposta')
 let btn_cadastrar_manual = document.getElementById('btn_cadastrar_manual')
 let btn_carga_lote = document.getElementById('btn_carga_lote')
 
-// Garante que a URL seja usada sem causar erro de redeclaração no navegador
-var API_URL = window.API_URL || 'https://sistemacompraswebrailway-production.up.railway.app'
-
 // =========================================================================
 // COMPORTAMENTO 1: CADASTRO MANUAL DO USUÁRIO
 // =========================================================================
@@ -37,7 +34,7 @@ btn_cadastrar_manual.addEventListener('click', (e) => {
         estado: estado
     }]
 
-    fetch(`${API_URL}/usuarios/carga-lote`, {
+    fetch('https://sistemacompraswebrailway-production.up.railway.app/usuarios/carga-lote', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(usuario)
@@ -67,7 +64,7 @@ btn_carga_lote.addEventListener('click', (e) => {
         resposta.innerHTML = '<p style="color: cyan;">Dados recebidos com sucesso! Transmitindo lote para o back-end...</p>'
         
         // 2. Repassa o array bruto (.users) diretamente ao endpoint de carga em lote
-        return fetch(`${API_URL}/usuarios/carga-lote`, {
+        return fetch('https://sistemacompraswebrailway-production.up.railway.app/usuarios/carga-lote', {
             method: 'POST',
             headers: { 
                 'Content-Type': 'application/json' 
